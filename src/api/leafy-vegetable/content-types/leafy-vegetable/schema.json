@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "leafy_vegetables",
+  "info": {
+    "singularName": "leafy-vegetable",
+    "pluralName": "leafy-vegetables",
+    "displayName": "Leafy Vegetables"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "product": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::product.product",
+      "inversedBy": "leafy_vegetables"
+    }
+  }
+}
